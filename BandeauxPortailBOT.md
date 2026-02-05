@@ -1,4 +1,4 @@
-# BandeauxPortailsBOT
+# BandeauxPortailsBOT.js
 
 ![Développeur](https://img.shields.io/badge/Développeur-Bahati11-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
