@@ -42,8 +42,12 @@ Pour lancer le dashboard ouvrez `Special:Blankpage/BandeauxPortailsBOT`
 | Pause (ms)    | Pause entre chaque modification en millisecondes | `55000` si vous n’avez pas le droit `bot` |
 
 ---
+## Aperçu
+![Screenshot_20260205-100456](https://github.com/user-attachments/assets/f044c70d-ae03-4881-9084-ff39ff0be23f)
 
 ## Notes importantes
 - Plus la pause est longue, plus vous évitez de surcharger le serveur.  
 - Aucun doublon ne sera ajouté, la casse est ignorée.  
 - ⚠️ Le script effectue des modifications réelles, utilisez-le avec prudence.
+
+[Poser des questions](mailto:saviplus.fr@gmail.com)
