@@ -1,0 +1,4 @@
+'''Bienvenue sur le wiki de SaviBot'''
+
+SaviBot propose est une collection de scripts pour automatiser certaines tâches sur les wikis, principalement sur Vikidia.  
+Cette page sert de portail principal pour accéder à la documentation de chaque script.
