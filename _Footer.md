@@ -1,1 +1,1 @@
-(c) 2026 - Savi+
+(c) 2026 - Savi+, Tout droit réservés
