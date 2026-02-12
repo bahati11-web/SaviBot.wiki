@@ -5,7 +5,7 @@
 
 ![Screenshot_20260205-100416](https://github.com/user-attachments/assets/4c7c837c-2277-4dac-997a-ed4c5106120d) 
 
-[BandeauxPortailsBOT.js](https://github.com/bahati11-web/SaviBot/blob/main/JavaScript/BandeauxPortailsBOT.js) est script JavaScript pour ajouter des portails sur les pages d'une catégorie avec son Bot, à partir d'un Dashboard sur le wiki.
+[BandeauxPortailsBOT.js](https://github.com/bahati11-web/SaviBot/blob/main/JavaScript/BandeauxPortailsBOT.js) est un script JavaScript pour ajouter des portails sur les pages d'une catégorie avec son Bot, à partir d'un Dashboard sur le wiki.
 
 ## Fonctionnalités
 > **Détection intelligente** des portails existants :  
